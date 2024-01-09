@@ -1,0 +1,11 @@
+# Dobrodošli v Mercedes blogu
+[Mercedes Benz](https://www.mercedes-benz.com/en/), nemška avtomobilska blagovna znamka, ima bogato zgodovino, segajočo v leto 1886. Znan je po luksuznih in prestižnih vozilih, inovacijah ter visoki zmogljivosti. Raznolika ponudba vključuje limuzine, športne avtomobile, terence in električna vozila, medtem ko divizija AMG predstavlja visokozmogljive različice. S svojo močno prisotnostjo v Formuli 1 skozi ekipo Mercedes-AMG Petronas Formula One, Mercedes-Benz dosega izjemne uspehe. Hkrati se zavezujeta trajnosti, elektrifikaciji ter spreminjanju avtomobilske industrije. Mercedes-Benz ostaja vodilna znamka, ki združuje tradicijo s sodobno tehnologijo, ponujajoč vozila za različne potrebe.
+
+## Zgodovina Mercedesa:
+V blogu je podrobno raziskana zgodovina blagovne znamke Mercedes-Benz, ki se začne z vizionarskima umoma Karla Benza in Gottlieba Daimlerja. Skozi poglavja se osredotoča na ključne mejnike, inovacije in nepozabne trenutke, ki so oblikovali Mercedes-Benz v sinonim za luksuz, inovacije ter neprekosljivo obrtništvo. Od zgodnjih dni avtomobilizma do sodobnih električnih in avtonomnih vozil, blog ponuja vpogled v brezčasno eleganco klasičnih modelov ter prilagajanje znamke nenehno spreminjajočim se zahtevam avtomobilske industrije.
+
+## AMG:
+Blog se nato posveti AMG, diviziji za izboljšanje zmogljivosti in tuning pri Mercedes-Benz. Predstavi ustanovitev AMG leta 1967 in ključne vidike, ki označujejo vozila te divizije. Omenjeni so elementi, kot so izjemne zmogljivosti, edinstveno oblikovanje, raznolikost modelov, najsodobnejša tehnologija ter ekskluzivni in ekološki vidiki. Predstavljene so tudi nekatere ikonične modele, ki so prispevali k slavi AMG, in poudarjena je izkušnja lastništva, ki združuje hitrost, zmogljivost in luksuz.
+
+## F1 Mercedes-AMG:
+Zadnji del bloga se posveča Formuli 1 in ekipi Mercedes-AMG Petronas Formula One. Raziskuje izvor sodelovanja Mercedesa v tem motošportu, tehnološke inovacije na področju aerodinamike ter strateško briljantnost ekipe. Poudarjena je tudi vloga voznikov, z osredotočenjem na dosežke legendarnega Lewisa Hamiltona. Skozi zaplete, zmage in izzive se razkriva zavezanost ekipe k preseganju meja zmogljivosti in tehnologije v svetu Formule 1.
